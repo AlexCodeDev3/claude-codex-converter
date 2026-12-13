@@ -1,31 +1,54 @@
+<div align="center">
+
 # Convertor Claude → Codex
 
-![Ilustrație cu extensii transformate în pachete compatibile cu Codex](docs/converter-banner.png)
+**Folosește extensiile Claude Code în fluxul tău de lucru din Codex.**
 
-Transformă skill-uri, comenzi, roluri, hook-uri, servere MCP, configurații LSP și cataloage de pluginuri Claude Code în pachete locale pentru Codex. Include aplicație Windows, plugin skill pentru Codex și raport interactiv de compatibilitate.
+Transformă skill-uri, comenzi, roluri, hook-uri, integrări MCP/LSP și cataloage de pluginuri în pachete locale compatibile cu Codex. Include o aplicație Windows și un raport care arată ce trebuie verificat.
 
-> Proiect comunitar, fără afiliere sau susținere din partea Anthropic ori OpenAI. Conversia nu garantează comportament identic. Verifică fișierele generate, permisiunile, scripturile și credentialele înainte să instalezi un plugin.
+[![Ultima versiune](https://img.shields.io/github/v/release/AlexCodeDev3/claude-codex-converter?display_name=tag&style=flat-square&color=5b63f6)](https://github.com/AlexCodeDev3/claude-codex-converter/releases/latest)
+[![Platformă](https://img.shields.io/badge/platform%C4%83-Windows-1685d1?style=flat-square)](https://github.com/AlexCodeDev3/claude-codex-converter/releases/latest)
+[![Limbaj](https://img.shields.io/badge/limbaj-Python-3776ab?style=flat-square)](https://www.python.org/)
 
-## Încearcă pe Windows
+<br>
 
-1. Descarcă `Claude-Codex.exe`, `Exemplu-Atelier.zip` și `Ghid-Claude-Codex.md` din [ultima versiune](../../releases/latest).
-2. Deschide aplicația și selectează arhiva exemplu pentru o conversie demonstrativă.
-3. Pentru pluginurile proprii, selectează un folder, o arhivă, un fișier sau un link public HTTPS GitHub/GitLab. Citește raportul înainte de instalare.
+[⬇ Descarcă aplicația](https://github.com/AlexCodeDev3/claude-codex-converter/releases/latest/download/Claude-Codex.exe) · [Încearcă exemplul](https://github.com/AlexCodeDev3/claude-codex-converter/releases/latest/download/Exemplu-Atelier.zip) · [Raport de compatibilitate](docs/Compatibilitate.html) · [English](README.md)
 
-Executabilul include Python. Adaptoarele MCP/LSP generate au nevoie de Python 3.10+ și de dependențele serverului ales. Convertorul nu instalează automat aceste dependențe.
+<br>
 
-## Fișiere utile
+![Extensii Claude Code transformate în pachete pentru Codex](docs/converter-banner.png)
 
-- [Raport interactiv de compatibilitate](docs/Compatibilitate.html)
-- [Ghidul în română](docs/Ghid-Claude-Codex.md)
-- [Pachet plugin Codex](release/Claude-Codex-Plugin.zip)
-- [Pachet exemplu](release/Exemplu-Atelier.zip)
+</div>
 
-Raportul descrie ce a recunoscut convertorul și ce trebuie adaptat sau verificat. Recunoașterea nu garantează funcționarea. Unele funcții depind de API-uri Claude, credențiale, servicii, hook-uri sau comenzi de sistem.
+## Începe aici
+
+1. Descarcă **Claude-Codex.exe** și **Exemplu-Atelier.zip** din [ultima versiune](https://github.com/AlexCodeDev3/claude-codex-converter/releases/latest).
+2. Deschide aplicația și selectează arhiva exemplu pentru a încerca o conversie.
+3. Selectează un folder, o arhivă, un fișier sau un URL public HTTPS GitHub/GitLab. Verifică raportul și fișierele generate înainte de instalare.
+
+Executabilul include Python. Scripturile bridge MCP/LSP generate au nevoie de Python 3.10+ și de dependențele serverului ales; convertorul nu instalează automat aceste dependențe.
+
+## Ce poate converti
+
+| Sursă Claude Code | Rezultat pentru Codex |
+| --- | --- |
+| Skill-uri, comenzi și roluri | Structură de skill/plugin Codex |
+| Hook-uri și cataloage de pluginuri | Setări recunoscute și note de compatibilitate |
+| Configurații MCP și LSP | Configurații adaptate și scripturi bridge opționale |
+| Fișiere locale sau repository-uri publice | Raport cu elementele care trebuie verificate |
+
+Consultă [raportul interactiv de compatibilitate](docs/Compatibilitate.html) pentru detalii despre recunoaștere și adaptare. Recunoașterea unui element nu garantează că va funcționa fără modificări: unele extensii depind de API-uri Claude, credențiale, servicii, hook-uri sau comenzi specifice sistemului de operare.
+
+## Ce include
+
+- **Aplicație desktop pentru Windows** — convertește un folder, o arhivă, un fișier sau un URL public.
+- **Skill convertor pentru Codex** — [pachet instalabil](release/Claude-Codex-Plugin.zip) pentru conversii ghidate din Codex.
+- **Exemplu și ghid** — [arhivă demonstrativă](release/Exemplu-Atelier.zip) și [ghid în română](docs/Ghid-Claude-Codex.md).
+- **Raport de compatibilitate** — verifică funcțiile recunoscute și pașii manuali înainte de folosire.
 
 ## Construire din sursă
 
-Necesită Python 3.10+; construirea aplicației grafice necesită Windows.
+Necesită Python 3.10+. Construirea executabilului desktop necesită Windows.
 
 ```powershell
 python -m unittest discover -s converter/tests -v
@@ -35,8 +58,10 @@ python converter/build_windows.py --out release --work build
 
 Parserul YAML inclus este în `converter/yaml`; licența sa este inclusă în `converter/yaml/LICENSE`.
 
-## Feedback și contribuții
+## Siguranță și limite
 
-Deschide un issue cu tipul sursei, versiunea Codex, versiunea convertorului și un fragment anonimizat din raport. Nu atașa chei API, arhive private sau cod proprietar. Sunt binevenite rapoartele reproductibile și pull request-urile.
+> Proiect comunitar, fără afiliere sau susținere din partea Anthropic ori OpenAI. Conversia nu garantează comportament identic. Verifică fișierele generate, permisiunile, scripturile și credențialele înainte de instalarea sau rularea unei extensii.
 
-Vezi [README.md](README.md) pentru engleză.
+## Feedback
+
+Te rugăm să [deschizi un issue](https://github.com/AlexCodeDev3/claude-codex-converter/issues) cu tipul sursei, versiunea Codex, versiunea convertorului și un fragment anonimizat din raport. Nu atașa chei API, arhive private sau cod proprietar. Sunt binevenite rapoartele reproductibile și pull request-urile.
