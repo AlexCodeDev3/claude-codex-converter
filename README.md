@@ -1,5 +1,7 @@
 # Claude → Codex Converter
 
+![Illustration of extension packages being converted into Codex compatible packages](docs/converter-banner.png)
+
 Convert Claude Code skills, commands, agents, hooks, MCP servers, LSP configurations, and plugin catalogs into local Codex plugin packages. Includes a Windows desktop app, a Codex skill plugin, and an interactive compatibility report.
 
 > This is a community tool, not affiliated with or endorsed by Anthropic or OpenAI. Conversion does not guarantee identical behavior. Review generated files, permissions, scripts, and credentials before installing any plugin.

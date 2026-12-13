@@ -1,5 +1,7 @@
 # Convertor Claude → Codex
 
+![Ilustrație cu extensii transformate în pachete compatibile cu Codex](docs/converter-banner.png)
+
 Transformă skill-uri, comenzi, roluri, hook-uri, servere MCP, configurații LSP și cataloage de pluginuri Claude Code în pachete locale pentru Codex. Include aplicație Windows, plugin skill pentru Codex și raport interactiv de compatibilitate.
 
 > Proiect comunitar, fără afiliere sau susținere din partea Anthropic ori OpenAI. Conversia nu garantează comportament identic. Verifică fișierele generate, permisiunile, scripturile și credentialele înainte să instalezi un plugin.
