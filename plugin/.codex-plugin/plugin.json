@@ -1,0 +1,13 @@
+{
+  "name": "import-claude",
+  "version": "2.0.0",
+  "description": "Convertește local skill-uri, comenzi, roluri și pluginuri Claude Code în cataloage Codex și verifică pachetele rezultate.",
+  "skills": "./skills/",
+  "keywords": ["claude-code", "codex", "skills", "import", "lsp", "mcp"],
+  "interface": {
+    "displayName": "Claude → Codex",
+    "shortDescription": "Importă extensii Claude Code în Codex",
+    "category": "Developer Tools",
+    "defaultPrompt": ["Convertește acest plugin Claude Code pentru Codex și arată-mi ce necesită adaptare."]
+  }
+}

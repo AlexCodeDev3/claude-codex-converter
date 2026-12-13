@@ -1,0 +1,3 @@
+interface:
+  display_name: "Claude → Codex"
+  short_description: "Convertește skill-uri și pluginuri Claude pentru Codex"
